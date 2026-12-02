@@ -7,13 +7,17 @@
     --light: #f0f3f5;
     --border: #d9e1e6;
     --text: #27323c;
-    --muted: #71808e;
+    --muted: #71808e;   
 }
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
 }
 
 body {
@@ -83,7 +87,6 @@ nav a {
     font-size: 11px;
     padding: 9px 13px;
     border-radius: 7px;
-    transition: background-color .2s ease, color .2s ease;
 }
 
 .nav-list > li > a:hover,
@@ -185,7 +188,6 @@ footer {
 .hero {
     background-color: var(--navy);
     background-image: linear-gradient(
-        rgba(17, 47, 67, 0.88),
         rgba(17, 47, 67, 0.88)
     ), url("../img/bg.jpg");
     background-position: center;
@@ -247,6 +249,31 @@ footer {
     color: #e0e7ec;
 }
 
+/* Home page typography */
+.logo h2 {
+    font-size: 20px;
+}
+
+.logo p {
+    font-size: 10px;
+}
+
+nav a {
+    font-size: 14px;
+}
+
+.language {
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-size: 40px;
+}
+
+.hero .description {
+    font-size: 16px;
+}
+
 /* ASSISTANCE SECTION */
 
 .assistance {
@@ -291,7 +318,6 @@ footer {
     width: 19px;
     height: 19px;
     fill: none;
-    stroke: currentColor;
     stroke-width: 1.7;
     stroke-linecap: round;
     stroke-linejoin: round;
@@ -369,7 +395,40 @@ footer {
     color: var(--muted);
 }
 
-/* ==============================ABOUT============================== */
+
+/* ==============================ABOUT PAGE============================== */
+
+.section-heading {
+    font-size: 30px;
+}
+
+.section-description {
+    font-size: 15px;
+}
+
+.assistance-card {
+    padding: 16px;
+}
+
+.assistance-card h3 {
+    font-size: 17px;
+}
+
+.assistance-card p {
+    font-size: 14px;
+}
+
+.assistance-card a {
+    font-size: 13px;
+}
+
+.how-it-works h2 {
+    font-size: 27px;
+}
+
+.about-intro h1 {
+    font-size: 30px;
+}
 
 .about {
     padding: 50px 100px;
@@ -384,81 +443,6 @@ footer {
     font-size: 15px;
     color: var(--muted);
 }
-
-/* ==============================SERVICES============================== */
-
-.listing-page {
-    margin: 0 8%;
-    padding: 64px 0 70px;
-}
-
-.listing-intro h1 {
-    font-size: 30px;
-    margin-bottom: 8px;
-}
-
-.listing-intro p {
-    color: var(--muted);
-    font-size: 15px;
-    margin-bottom: 24px;
-}
-
-.listing-search {
-    height: 61px;
-    display: flex;
-    align-items: center;
-    padding: 5px 10px 5px 14px;
-    border: 1px solid var(--border);
-    border-radius: 8px;
-}
-
-.listing-search input {
-    flex: 1;
-    height: 100%;
-    border: none;
-    outline: none;
-    color: var(--text);
-    font-family: Helvetica, Arial, sans-serif;
-    font-size: 14px;
-}
-
-.listing-search input::placeholder {
-    color: var(--muted);
-}
-
-.listing-search button,
-.filter,
-.listing-filters button {
-    border: none;
-    border-radius: 20px;
-    background-color: var(--light);
-    color: var(--blue);
-    font-weight: bold;
-    font-size: 12px;
-}
-
-.listing-search button {
-    padding: 10px 15px;
-}
-
-.listing-filters {
-    display: flex;
-    gap: 10px;
-    margin: 24px 0;
-}
-
-.listing-filters button,
-.filter {
-    padding: 9px 14px;
-}
-
-.services-note {
-    margin-top: 24px;
-    color: var(--muted);
-    font-size: 12px;
-}
-
-/* ==============================ABOUT PAGE============================== */
 
 .about-page {
     padding: 64px 8% 71px;
@@ -534,7 +518,7 @@ footer {
     line-height: 1.35;
 }
 
-.about-feature-copy > p:not(.feature-label) {
+.about-feature-copy > p {
     color: #d1dce4;
     margin-bottom: 23px;
 }
@@ -671,6 +655,96 @@ footer {
     font-size: 9px;
 }
 
+.about-note {
+    margin-top: 32px;
+    padding: 26px 24px;
+    background: var(--light);
+    border-radius: 8px;
+}
+
+.about-note h3 {
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.about-note p {
+    font-size: 13px;
+}
+
+/* ==============================SERVICES(REUSABLES)============================== */
+
+.listing-page {
+    margin: 0 8%;
+    padding: 64px 0 70px;
+}
+
+.listing-intro h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.listing-intro p {
+    color: var(--muted);
+    font-size: 15px;
+    margin-bottom: 24px;
+}
+
+.listing-search {
+    height: 61px;
+    display: flex;
+    align-items: center;
+    padding: 5px 10px 5px 14px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+}
+
+.listing-search input {
+    flex: 1;
+    height: 100%;
+    border: none;
+    outline: none;
+    color: var(--text);
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 14px;
+}
+
+.listing-search input::placeholder {
+    color: var(--muted);
+}
+
+.listing-search button,
+.filter,
+.listing-filters button {
+    border: none;
+    border-radius: 20px;
+    background-color: var(--light);
+    color: var(--blue);
+    font-weight: bold;
+    font-size: 12px;
+}
+
+.listing-search button {
+    padding: 10px 15px;
+}
+
+.listing-filters {
+    display: flex;
+    gap: 10px;
+    margin: 24px 0;
+}
+
+.listing-filters button,
+.filter {
+    padding: 9px 14px;
+}
+
+.services-note {
+    margin-top: 24px;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+
 /* LISTING PAGES */
 .listing-grid {
     display: grid;
@@ -727,88 +801,6 @@ footer {
     font-size: 13px;
 }
 
-/* CONTACT PAGE */
-.contacts {
-    display: flex;
-    flex-direction: column;
-    margin: 0 8%;
-    padding: 64px 0;
-}
-
-.contactsB {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 28px;
-}
-
-.contact {
-    display: block;
-}
-
-.contact-card {
-    border: 1px solid var(--border);
-    border-radius: 8px;
-    width: auto;
-    padding: 24px;
-}
-
-.contact-card h3 {
-    font-size: 21px;
-    margin-bottom: 14px;
-}
-
-.cForm {
-    font-family: Helvetica, Arial, sans-serif;
-    font-weight: bold;
-    margin-top: 0;
-    font-size: 13px;
-}
-
-.contact-card input[type=text],
-.contact-card textarea {
-    display: block;
-    width: 100%;
-    padding: 0 12px;
-    margin: 8px 0 13px;
-    font: 14px Helvetica, Arial, sans-serif;
-    color: var(--text);
-}
-
-.contact-card input[type=text] {
-    height: 41px;
-    border: 1px solid var(--border);
-    border-radius: 5px;
-}
-
-.contact-card textarea {
-    border: 1px solid var(--border);
-    border-radius: 5px;
-    height: 128px;
-    padding-top: 10px;
-    resize: vertical;
-}
-
-.contact-card input[type=SendMessagebtn] {
-    width: 110px;
-    font-size: 13px;
-    font-weight: bold;
-    text-align: center;
-    background-color: var(--light);
-    color: var(--blue);
-    padding: 7px;
-    border: none;
-    border-radius: 20px;
-    margin-top: -1px;
-}
-
-.getTouch {
-    background-color: var(--light);
-    width: auto;
-    min-height: 307px;
-    padding: 22px 24px;
-    border-radius: 9px;
-}
-
 /* Shared detail links */
 .listing-card a,
 .purpose-card a {
@@ -820,22 +812,6 @@ footer {
 .purpose-card a i {
     margin-left: 4px;
     font-size: 11px;
-}
-
-.getTouch .section-heading {
-    font-size: 21px;
-    margin-bottom: 16px;
-}
-
-.getTouch h3 {
-    font-size: 14px;
-    margin: 0 0 14px;
-}
-
-.getTouch .section-description {
-    font-size: 14px;
-    line-height: 1.25;
-    margin-bottom: 16px;
 }
 
 /* ==============================FAQ PAGE============================== */
@@ -879,119 +855,4 @@ footer {
 .faq-card a i {
     margin-left: 4px;
     font-size: 11px;
-}
-
-/* Purpose section */
-.purpose {
-    margin-top: 44px;
-}
-
-.purpose-intro {
-    margin-bottom: 32px;
-}
-
-.purpose-cards {
-    gap: 22px;
-}
-
-.purpose-card {
-    min-height: 151px;
-    padding: 24px;
-}
-
-.purpose-card h3 {
-    font-size: 20px;
-    margin-bottom: 12px;
-}
-
-.purpose-card p {
-    min-height: 40px;
-    font-size: 14px;
-    line-height: 1.25;
-    margin-bottom: 11px;
-}
-
-.about-note {
-    margin-top: 32px;
-    padding: 26px 24px;
-    background: var(--light);
-    border-radius: 8px;
-}
-
-.about-note h3 {
-    font-size: 16px;
-    margin-bottom: 10px;
-}
-
-.about-note p {
-    font-size: 13px;
-}
-
-/* Home page typography */
-.logo h2 {
-    font-size: 20px;
-}
-
-.logo p {
-    font-size: 10px;
-}
-
-nav a {
-    font-size: 14px;
-}
-
-.language {
-    font-size: 12px;
-}
-
-.hero h1 {
-    font-size: 40px;
-}
-
-.hero .description {
-    font-size: 16px;
-}
-
-.browse {
-    font-size: 12px;
-}
-
-.section-heading {
-    font-size: 30px;
-}
-
-.section-description {
-    font-size: 15px;
-}
-
-.assistance-card {
-    padding: 16px;
-}
-
-.assistance-card h3 {
-    font-size: 17px;
-}
-
-.assistance-card p {
-    font-size: 14px;
-}
-
-.assistance-card a {
-    font-size: 13px;
-}
-
-.how-it-works h2 {
-    font-size: 27px;
-}
-
-.step h3 {
-    font-size: 17px;
-}
-
-.step p {
-    font-size: 14px;
-}
-
-.about-intro h1 {
-    font-size: 30px;
 }
